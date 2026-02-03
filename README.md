@@ -1,0 +1,2 @@
+# 53623358-9024-434d-b960-6cfa3c235c0f-hero-1
+Hero section variant 1 for 53623358-9024-434d-b960-6cfa3c235c0f
